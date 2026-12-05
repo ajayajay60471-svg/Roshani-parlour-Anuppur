@@ -1,0 +1,6 @@
+{
+  "name": "Shanti Beauty Salon",
+  "description": "Women's beauty salon, hair spa, skincare, and bridal studio on Station Road, Anuppur with direct WhatsApp appointment booking.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
